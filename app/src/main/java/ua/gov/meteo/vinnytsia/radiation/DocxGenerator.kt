@@ -62,7 +62,7 @@ object DocxGenerator {
             "[[O]]" to operator
         )
 
-        val fileName = "${AppConfig.FILE_PREFIX}${slot.format(DateTimeFormatter.ofPattern("dd.MM.yyyy"))}р. ${slot.format(DateTimeFormatter.ofPattern("HH"))}.00.docx"
+        val fileName = "${AppConfig.FILE_PREFIX}${slot.format(DateTimeFormatter.ofPattern("dd.MM.yy"))} ${slot.format(DateTimeFormatter.ofPattern("HH"))}.00.docx"
 
         val reportsDir = File(context.filesDir, "reports")
         if (!reportsDir.exists()) reportsDir.mkdirs()
